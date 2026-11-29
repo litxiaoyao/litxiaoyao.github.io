@@ -206,7 +206,7 @@ strong{color:var(--text)}
   min-width:75px;
   width:100%;
   height:auto;
-  border-radius:50%;
+  border-radius:0;
   padding:5px;
   border:1px solid var(--avatar-border);
   background:var(--card-bg);
